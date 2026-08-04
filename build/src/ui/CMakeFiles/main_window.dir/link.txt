@@ -1,2 +1,0 @@
-/usr/bin/ar qc libmain_window.a CMakeFiles/main_window.dir/main_window_autogen/mocs_compilation.cpp.o CMakeFiles/main_window.dir/window.cpp.o CMakeFiles/main_window.dir/widgets/selection.cpp.o
-/usr/bin/ranlib libmain_window.a

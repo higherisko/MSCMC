@@ -1,5 +1,0 @@
-# Hashes of file build rules.
-ec4ea95e295ae472378aace4faa52259 src/main/CMakeFiles/main_autogen
-5f0748f60a82e0ccbf4fae13a42665a5 src/main/main_autogen/timestamp
-e0950c5599e614482a69cdcd13b0599e src/ui/CMakeFiles/main_window_autogen
-d17be37d1b249c3f62a2ac8d4e19943d src/ui/main_window_autogen/timestamp
