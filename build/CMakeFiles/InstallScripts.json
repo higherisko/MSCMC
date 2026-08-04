@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/vilicicko/Documents/Programovanie/MSCMC/build/cmake_install.cmake",
+		"/home/vilicicko/Documents/Programovanie/MSCMC/build/src/cmake_install.cmake",
+		"/home/vilicicko/Documents/Programovanie/MSCMC/build/src/main/cmake_install.cmake",
+		"/home/vilicicko/Documents/Programovanie/MSCMC/build/src/ui/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
