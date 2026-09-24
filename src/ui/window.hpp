@@ -39,6 +39,9 @@ private:
     QHBoxLayout *bottomLayout;
     QPushButton *leftAdd;
     QPushButton *leftRemove;
+
+    QVBoxLayout *centreLayout;
+    QPushButton *startButton;
     
     QVBoxLayout *rightLayout;
     QLabel *rightTitle;

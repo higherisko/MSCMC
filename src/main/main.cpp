@@ -1,11 +1,8 @@
-#include "window.hpp"
-#include <QApplication>
+#include "application.hpp"
 
 int main(int argc, char *argv[]) {
     QApplication a(argc,argv);
-    
-    Window w;
-    w.show();
+    Application app;
     
     return a.exec();
 }

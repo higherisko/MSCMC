@@ -1,2 +1,5 @@
 add_subdirectory(main)
 add_subdirectory(ui)
+add_subdirectory(execLinker)
+add_subdirectory(converter)
+add_subdirectory(app)

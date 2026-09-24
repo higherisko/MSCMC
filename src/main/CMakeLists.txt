@@ -1,6 +1,6 @@
 qt_add_executable(main main.cpp)
 
-target_link_libraries(main PRIVATE main_window)
+target_link_libraries(main PRIVATE applicationLib)
 
 set_target_properties(main PROPERTIES
     MACOSX_BUNDLE_BUNDLE_VERSION ${PROJECT_VERSION}
